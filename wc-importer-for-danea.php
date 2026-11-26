@@ -5,7 +5,7 @@
  * Description: If you've built your online store with WooCommerce and you're using Danea Easyfatt as management software
  * you definitely need ilGhera Danea Importer for WooCommerce!
  * You'll be able to import client and suppliers width this free version, also products and orders with the premium one.
- * Version: 1.4.10
+ * Version: 1.4.11
  * Requires at least: 6.0
  * Tested up to: 7.1
  * WC tested up to: 11.3.1
@@ -93,7 +93,7 @@ final class WCIFD_Plugin {
 	 *
 	 * @var string
 	 */
-	private $version = '1.4.10';
+	private $version = '1.4.11';
 
 	/**
 	 * Class constructor.
