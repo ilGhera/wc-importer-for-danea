@@ -1,8 +1,8 @@
 === ilGhera Danea Importer for WooCommerce ===
 Contributors: ghera74
 Tags: Fattura elettronica, Danea Easyfatt, gestionale, prodotti, sincronizzazione
-Version: 1.4.12
-Stable tag: 1.4.12
+Version: 1.4.13
+Stable tag: 1.4.13
 Requires at least: 6.0
 Tested up to: 7.2
 WC tested up to: 11.3.2
@@ -67,6 +67,12 @@ Once activated, you'll find the plugin options in your WordPress in **WooCommerc
 
 
 == Changelog ==
+
+= 1.4.13 =
+Release Date: 17 December 2026
+
+* Compatibility: WooCommerce 11.3.2
+
 
 = 1.4.12 =
 Release Date: 10 December 2026
