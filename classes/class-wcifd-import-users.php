@@ -121,7 +121,10 @@ class WCIFD_Import_Users {
                 update_option( 'wcifd-' . $this->type . '-role', $role );
             }
 
-            return isset( $_FILES[ $this->type . '-list' ]['tmp_name'] ) ? sanitize_text_field( wp_unslash( $_FILES[ $this->type . '-list' ]['tmp_name'] ) ) : '';
+            /* Il percorso temporaneo non va passato da wp_unslash() né da sanitize_text_field(): su Windows ne toglierebbe le barre inverse. */
+            $tmp_file = isset( $_FILES[ $this->type . '-list' ]['tmp_name'] ) ? $_FILES[ $this->type . '-list' ]['tmp_name'] : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized, WordPress.Security.ValidatedSanitizedInput.MissingUnslash -- percorso generato da PHP, verificato con is_uploaded_file().
+
+            return ( is_string( $tmp_file ) && is_uploaded_file( $tmp_file ) ) ? $tmp_file : '';
         }
     }
 

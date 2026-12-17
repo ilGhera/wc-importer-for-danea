@@ -823,7 +823,10 @@ class WCIFD_Functions {
 				/* Products import */
 				if ( 'data' === $mode ) {
 
-					if ( isset( $_FILES['file']['tmp_name'] ) && move_uploaded_file( sanitize_text_field( wp_unslash( $_FILES['file']['tmp_name'] ) ), 'wcifd-prodotti.xml' ) ) {
+					/* Il percorso temporaneo non va passato da wp_unslash() né da sanitize_text_field(): su Windows ne toglierebbe le barre inverse. */
+					$tmp_file = isset( $_FILES['file']['tmp_name'] ) ? $_FILES['file']['tmp_name'] : null; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized, WordPress.Security.ValidatedSanitizedInput.MissingUnslash -- percorso generato da PHP, verificato con is_uploaded_file().
+
+					if ( is_string( $tmp_file ) && is_uploaded_file( $tmp_file ) && move_uploaded_file( $tmp_file, 'wcifd-prodotti.xml' ) ) {
 
 						new WCIFD_Catalog_Update( 'wcifd-prodotti.xml' );
 
