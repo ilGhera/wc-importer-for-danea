@@ -71,7 +71,7 @@ Once activated, you'll find the plugin options in your WordPress in **WooCommerc
 = 1.4.13 =
 Release Date: 17 December 2026
 
-* Compatibility: WooCommerce 11.3.2
+* Bug Fix: importazione e invio da Danea di nuovo funzionanti sui siti WordPress installati su Windows
 
 
 = 1.4.12 =
