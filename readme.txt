@@ -173,7 +173,7 @@ Data di rilascio: 29 Settembre, 2025
 Data di rilascio: 13 Giugno, 2025
 
 * Miglioramento: Aggiunta piena compatibilità con WooCommerce High-Performance Order Storage (HPOS) per una migliore gestione degli ordini e una maggiore efficienza del database.
-* Miglioramento: Ottimizzate prestazioni e stabilità di caricamento del plugin, affinando i tempi di istanziazione delle classi per un'avvio più fluido.
+* Miglioramento: Ottimizzate prestazioni e stabilità di caricamento del plugin, affinando i tempi di istanziazione delle classi per un avvio più fluido.
 * Miglioramento: (Premium) Introdotte opzioni complete per la pulizia delle attività di Action Scheduler, che permettono agli amministratori di definire i giorni di conservazione per le attività completate, fallite e annullate, migliorando l'igiene del database.
 * Miglioramento: (Premium) Implementati i metodi CRUD (Create, Read, Update, Delete) per prodotti e ordini, offrendo una gestione dei dati più solida ed efficiente.
 * Miglioramento: (Premium) Migliorata la sincronizzazione degli attributi prodotto: se un attributo viene rimosso in Danea, il plugin ora elimina automaticamente le variazioni prodotto WooCommerce dipendenti durante la sincronizzazione, garantendo la coerenza dei dati.
@@ -181,8 +181,8 @@ Data di rilascio: 13 Giugno, 2025
 * Miglioramento: (Premium) Migliorata la sincronizzazione delle immagini prodotto, per una gestione più affidabile ed efficiente delle immagini durante importazioni e aggiornamenti.
 * Miglioramento: Adeguato agli WordPress Coding Standards, per migliorare qualità del codice, leggibilità e manutenibilità futura.
 * Miglioramento: (Premium) Migliore gestione dei campi personalizzati: implementata una logica solida per i campi personalizzati di Danea Easyfatt (CustomField1-4).
-* Miglioramento: (Premium) Aggiunta condizionale dei tag: I tag prodotto vengono ora svuotati prima dell'importazione, a meno che almeno un campo personalizzato configurato come 'tag' non abbia l'opzione 'append' esplicitamente attiva. Così i tag esistenti restano sotto controllo preciso.
-* Miglioramento: (Premium) Salvataggio ottimizzato: Attributi e tag prodotto vengono ora salvati una sola volta alla fine del metodo `danea_custom_fields`, migliorando prestazioni e coerenza dei dati.
+* Miglioramento: (Premium) Aggiunta condizionale dei tag: i tag prodotto vengono ora svuotati prima dell'importazione, a meno che almeno un campo personalizzato configurato come 'tag' non abbia l'opzione 'append' esplicitamente attiva. Così i tag esistenti restano sotto controllo preciso.
+* Miglioramento: (Premium) Salvataggio ottimizzato: attributi e tag prodotto vengono ora salvati una sola volta alla fine del metodo `danea_custom_fields`, migliorando prestazioni e coerenza dei dati.
 * Miglioramento: (Premium) Log dettagliato della sincronizzazione: aggiunte informazioni complete sul processo di sincronizzazione nel log del plugin, per un monitoraggio e una risoluzione dei problemi migliori.
 * Miglioramento: (Premium) Barra di avanzamento: la barra ora riflette con precisione l'avanzamento della cancellazione dei prodotti durante la sincronizzazione, offrendo una visione più chiara del processo di importazione.
 * Aggiornamento: (Premium) Action Scheduler
