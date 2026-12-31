@@ -92,9 +92,9 @@ Once activated, you'll find the plugin options in your WordPress dashboard under
 == Changelog ==
 
 = 1.4.14 =
-Release Date: 24 December 2026
+Release Date: 31 December 2026
 
-* Enhancement: WooCommerce 11.4.1 compatibility
+* Compatibility: WooCommerce 11.4.2
 
 
 = 1.4.13 =
